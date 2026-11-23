@@ -1,0 +1,21 @@
+# CLion
+.idea/
+cmake-build-*/
+src/videos/*.mp4
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+
+# CMake
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Other
+.cache/
+.DS_Store

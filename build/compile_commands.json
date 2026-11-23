@@ -1,0 +1,80 @@
+[
+{
+  "directory": "/home/dmytros/JAS/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/dmytros/JAS/build/JASApp_autogen/include -isystem /usr/include/opencv4 -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -std=gnu++20 -fPIC -o CMakeFiles/JASApp.dir/JASApp_autogen/mocs_compilation.cpp.o -c /home/dmytros/JAS/build/JASApp_autogen/mocs_compilation.cpp",
+  "file": "/home/dmytros/JAS/build/JASApp_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/JASApp.dir/JASApp_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/dmytros/JAS/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/dmytros/JAS/build/JASApp_autogen/include -isystem /usr/include/opencv4 -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -std=gnu++20 -fPIC -o CMakeFiles/JASApp.dir/src/main.cpp.o -c /home/dmytros/JAS/src/main.cpp",
+  "file": "/home/dmytros/JAS/src/main.cpp",
+  "output": "CMakeFiles/JASApp.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/dmytros/JAS/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/dmytros/JAS/build/JASApp_autogen/include -isystem /usr/include/opencv4 -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -std=gnu++20 -fPIC -o CMakeFiles/JASApp.dir/src/funcs/hamming.cpp.o -c /home/dmytros/JAS/src/funcs/hamming.cpp",
+  "file": "/home/dmytros/JAS/src/funcs/hamming.cpp",
+  "output": "CMakeFiles/JASApp.dir/src/funcs/hamming.cpp.o"
+},
+{
+  "directory": "/home/dmytros/JAS/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/dmytros/JAS/build/JASApp_autogen/include -isystem /usr/include/opencv4 -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -std=gnu++20 -fPIC -o CMakeFiles/JASApp.dir/src/funcs/to_hex_string.cpp.o -c /home/dmytros/JAS/src/funcs/to_hex_string.cpp",
+  "file": "/home/dmytros/JAS/src/funcs/to_hex_string.cpp",
+  "output": "CMakeFiles/JASApp.dir/src/funcs/to_hex_string.cpp.o"
+},
+{
+  "directory": "/home/dmytros/JAS/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/dmytros/JAS/build/JASApp_autogen/include -isystem /usr/include/opencv4 -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -std=gnu++20 -fPIC -o CMakeFiles/JASApp.dir/src/gui/change_detector.cpp.o -c /home/dmytros/JAS/src/gui/change_detector.cpp",
+  "file": "/home/dmytros/JAS/src/gui/change_detector.cpp",
+  "output": "CMakeFiles/JASApp.dir/src/gui/change_detector.cpp.o"
+},
+{
+  "directory": "/home/dmytros/JAS/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/dmytros/JAS/build/JASApp_autogen/include -isystem /usr/include/opencv4 -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -std=gnu++20 -fPIC -o CMakeFiles/JASApp.dir/src/gui/mainwindow.cpp.o -c /home/dmytros/JAS/src/gui/mainwindow.cpp",
+  "file": "/home/dmytros/JAS/src/gui/mainwindow.cpp",
+  "output": "CMakeFiles/JASApp.dir/src/gui/mainwindow.cpp.o"
+},
+{
+  "directory": "/home/dmytros/JAS/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/dmytros/JAS/build/JASApp_autogen/include -isystem /usr/include/opencv4 -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -std=gnu++20 -fPIC -o CMakeFiles/JASApp.dir/src/hashing/ahash.cpp.o -c /home/dmytros/JAS/src/hashing/ahash.cpp",
+  "file": "/home/dmytros/JAS/src/hashing/ahash.cpp",
+  "output": "CMakeFiles/JASApp.dir/src/hashing/ahash.cpp.o"
+},
+{
+  "directory": "/home/dmytros/JAS/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/dmytros/JAS/build/JASApp_autogen/include -isystem /usr/include/opencv4 -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -std=gnu++20 -fPIC -o CMakeFiles/JASApp.dir/src/hashing/dhash.cpp.o -c /home/dmytros/JAS/src/hashing/dhash.cpp",
+  "file": "/home/dmytros/JAS/src/hashing/dhash.cpp",
+  "output": "CMakeFiles/JASApp.dir/src/hashing/dhash.cpp.o"
+},
+{
+  "directory": "/home/dmytros/JAS/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/dmytros/JAS/build/JASApp_autogen/include -isystem /usr/include/opencv4 -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -std=gnu++20 -fPIC -o CMakeFiles/JASApp.dir/src/hashing/mhash.cpp.o -c /home/dmytros/JAS/src/hashing/mhash.cpp",
+  "file": "/home/dmytros/JAS/src/hashing/mhash.cpp",
+  "output": "CMakeFiles/JASApp.dir/src/hashing/mhash.cpp.o"
+},
+{
+  "directory": "/home/dmytros/JAS/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/dmytros/JAS/build/JASApp_autogen/include -isystem /usr/include/opencv4 -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -std=gnu++20 -fPIC -o CMakeFiles/JASApp.dir/src/hashing/nhash.cpp.o -c /home/dmytros/JAS/src/hashing/nhash.cpp",
+  "file": "/home/dmytros/JAS/src/hashing/nhash.cpp",
+  "output": "CMakeFiles/JASApp.dir/src/hashing/nhash.cpp.o"
+},
+{
+  "directory": "/home/dmytros/JAS/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/dmytros/JAS/build/JASApp_autogen/include -isystem /usr/include/opencv4 -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -std=gnu++20 -fPIC -o CMakeFiles/JASApp.dir/src/hashing/phash.cpp.o -c /home/dmytros/JAS/src/hashing/phash.cpp",
+  "file": "/home/dmytros/JAS/src/hashing/phash.cpp",
+  "output": "CMakeFiles/JASApp.dir/src/hashing/phash.cpp.o"
+},
+{
+  "directory": "/home/dmytros/JAS/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/dmytros/JAS/build/JASApp_autogen/include -isystem /usr/include/opencv4 -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -std=gnu++20 -fPIC -o CMakeFiles/JASApp.dir/src/hashing/prhash.cpp.o -c /home/dmytros/JAS/src/hashing/prhash.cpp",
+  "file": "/home/dmytros/JAS/src/hashing/prhash.cpp",
+  "output": "CMakeFiles/JASApp.dir/src/hashing/prhash.cpp.o"
+},
+{
+  "directory": "/home/dmytros/JAS/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -I/home/dmytros/JAS/build/JASApp_autogen/include -isystem /usr/include/opencv4 -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -std=gnu++20 -fPIC -o CMakeFiles/JASApp.dir/src/hashing/vhash.cpp.o -c /home/dmytros/JAS/src/hashing/vhash.cpp",
+  "file": "/home/dmytros/JAS/src/hashing/vhash.cpp",
+  "output": "CMakeFiles/JASApp.dir/src/hashing/vhash.cpp.o"
+}
+]

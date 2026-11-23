@@ -1,0 +1,40 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/JASApp_autogen.dir/AutogenUsed.txt"
+  "CMakeFiles/JASApp_autogen.dir/ParseCache.txt"
+  "JASApp_autogen"
+  "CMakeFiles/JASApp.dir/JASApp_autogen/mocs_compilation.cpp.o"
+  "CMakeFiles/JASApp.dir/JASApp_autogen/mocs_compilation.cpp.o.d"
+  "CMakeFiles/JASApp.dir/src/funcs/hamming.cpp.o"
+  "CMakeFiles/JASApp.dir/src/funcs/hamming.cpp.o.d"
+  "CMakeFiles/JASApp.dir/src/funcs/to_hex_string.cpp.o"
+  "CMakeFiles/JASApp.dir/src/funcs/to_hex_string.cpp.o.d"
+  "CMakeFiles/JASApp.dir/src/gui/change_detector.cpp.o"
+  "CMakeFiles/JASApp.dir/src/gui/change_detector.cpp.o.d"
+  "CMakeFiles/JASApp.dir/src/gui/mainwindow.cpp.o"
+  "CMakeFiles/JASApp.dir/src/gui/mainwindow.cpp.o.d"
+  "CMakeFiles/JASApp.dir/src/hashing/ahash.cpp.o"
+  "CMakeFiles/JASApp.dir/src/hashing/ahash.cpp.o.d"
+  "CMakeFiles/JASApp.dir/src/hashing/dhash.cpp.o"
+  "CMakeFiles/JASApp.dir/src/hashing/dhash.cpp.o.d"
+  "CMakeFiles/JASApp.dir/src/hashing/mhash.cpp.o"
+  "CMakeFiles/JASApp.dir/src/hashing/mhash.cpp.o.d"
+  "CMakeFiles/JASApp.dir/src/hashing/nhash.cpp.o"
+  "CMakeFiles/JASApp.dir/src/hashing/nhash.cpp.o.d"
+  "CMakeFiles/JASApp.dir/src/hashing/phash.cpp.o"
+  "CMakeFiles/JASApp.dir/src/hashing/phash.cpp.o.d"
+  "CMakeFiles/JASApp.dir/src/hashing/prhash.cpp.o"
+  "CMakeFiles/JASApp.dir/src/hashing/prhash.cpp.o.d"
+  "CMakeFiles/JASApp.dir/src/hashing/vhash.cpp.o"
+  "CMakeFiles/JASApp.dir/src/hashing/vhash.cpp.o.d"
+  "CMakeFiles/JASApp.dir/src/main.cpp.o"
+  "CMakeFiles/JASApp.dir/src/main.cpp.o.d"
+  "JASApp"
+  "JASApp.pdb"
+  "JASApp_autogen/mocs_compilation.cpp"
+  "JASApp_autogen/timestamp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/JASApp.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

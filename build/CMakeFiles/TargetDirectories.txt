@@ -1,0 +1,5 @@
+/home/dmytros/JAS/build/CMakeFiles/JASApp.dir
+/home/dmytros/JAS/build/CMakeFiles/edit_cache.dir
+/home/dmytros/JAS/build/CMakeFiles/rebuild_cache.dir
+/home/dmytros/JAS/build/CMakeFiles/JASApp_autogen_timestamp_deps.dir
+/home/dmytros/JAS/build/CMakeFiles/JASApp_autogen.dir
